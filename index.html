@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regex Tester</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<main class="app">
+  <header>
+    <h1><span class="prompt">&gt;</span> Regex Tester</h1>
+    <p>Write a pattern, watch the matches light up.</p>
+  </header>
+
+  <div class="pattern-row">
+    <span class="slash">/</span>
+    <input id="pattern" value="\b[\w.+-]+@[\w-]+\.[\w.]+\b" spellcheck="false" aria-label="Regular expression">
+    <span class="slash">/</span>
+    <div class="flags">
+      <label><input type="checkbox" id="flagG" checked> g</label>
+      <label><input type="checkbox" id="flagI"> i</label>
+      <label><input type="checkbox" id="flagM"> m</label>
+    </div>
+  </div>
+
+  <p class="error" id="error" hidden></p>
+  <p class="status" id="status">0 matches</p>
+
+  <section class="panel">
+    <p class="label">Test string</p>
+    <textarea id="text" spellcheck="false" aria-label="Test string">Contact ada@example.com or grace@math.org for the notes. The 1940s changed computing, and hello@studio.dev built the next wave.</textarea>
+  </section>
+
+  <section class="panel">
+    <p class="label">Preview</p>
+    <div class="preview" id="preview"></div>
+  </section>
+
+  <section class="panel">
+    <p class="label">Matches</p>
+    <ol class="matches" id="matches"></ol>
+    <p class="none" id="none" hidden>No matches in this string.</p>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
