@@ -2,6 +2,14 @@
 
 A live regular expression playground with highlighting and match details.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Pattern input with g, i and m flags
